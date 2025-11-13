@@ -1,0 +1,173 @@
+[
+  {
+    "id": "277826e6-eceb-489a-b665-11885b422c91",
+    "userId": "test-user-uuid",
+    "products": [
+      {
+        "productId": "p1",
+        "name": "Test Product",
+        "quantity": 2,
+        "price": 29.99
+      }
+    ],
+    "totalPrice": 59.98,
+    "status": "pending",
+    "createdAt": "2025-11-12T13:37:18.637Z"
+  },
+  {
+    "id": "ed897494-8f3a-498b-a3d4-3ceab4756590",
+    "userId": "test-user-uuid",
+    "products": [
+      {
+        "productId": "p1",
+        "name": "Test Product",
+        "quantity": 2,
+        "price": 29.99
+      }
+    ],
+    "totalPrice": 59.98,
+    "status": "pending",
+    "createdAt": "2025-11-12T13:38:47.469Z"
+  },
+  {
+    "id": "bd381e70-822e-4ad6-ab31-ea4cffb4fc93",
+    "userId": "test-user-uuid",
+    "products": [
+      {
+        "productId": "p1",
+        "name": "Test Product",
+        "quantity": 2,
+        "price": 29.99
+      }
+    ],
+    "totalPrice": 59.98,
+    "status": "pending",
+    "createdAt": "2025-11-12T13:39:49.156Z"
+  },
+  {
+    "id": "2dea5e13-6c5e-4824-a4d1-7247fd590cb6",
+    "userId": "user-uuid-001",
+    "products": [
+      {
+        "productId": "b2216058-8859-4c04-8c20-d09787a9bcf3",
+        "name": "Elden ring",
+        "quantity": 2,
+        "price": 69.99
+      }
+    ],
+    "totalPrice": 139.98,
+    "status": "pending",
+    "createdAt": "2025-11-12T19:34:04.369Z"
+  },
+  {
+    "id": "019545aa-cdd8-45f6-9931-a71976730e74",
+    "userId": "user-uuid-001",
+    "products": [
+      {
+        "productId": "p1",
+        "name": "Test Product",
+        "quantity": 2,
+        "price": 29.99
+      },
+      {
+        "productId": "b2216058-8859-4c04-8c20-d09787a9bcf3",
+        "name": "Elden ring",
+        "quantity": 3,
+        "price": 69.99
+      },
+      {
+        "productId": "dde0a986-165c-4c48-b9ba-21d355ebec6c",
+        "name": "Sekiro",
+        "quantity": 4,
+        "price": 70.99
+      }
+    ],
+    "totalPrice": 553.91,
+    "status": "pending",
+    "createdAt": "2025-11-12T19:35:54.481Z"
+  },
+  {
+    "id": "a199e214-8c35-4691-addd-fd10a36ca94b",
+    "userId": "user-uuid-001",
+    "products": [
+      {
+        "productId": "dde0a986-165c-4c48-b9ba-21d355ebec6c",
+        "name": "Sekiro",
+        "quantity": 2,
+        "price": 70.99
+      },
+      {
+        "productId": "b2216058-8859-4c04-8c20-d09787a9bcf3",
+        "name": "Elden ring",
+        "quantity": 3,
+        "price": 70.99
+      }
+    ],
+    "totalPrice": 354.94999999999993,
+    "status": "pending",
+    "createdAt": "2025-11-12T21:50:55.575Z"
+  },
+  {
+    "id": "bfda33f0-78be-4290-aaed-3da4d0cfd7e4",
+    "userId": "user-uuid-001",
+    "products": [
+      {
+        "productId": "dde0a986-165c-4c48-b9ba-21d355ebec6c",
+        "name": "Sekiro",
+        "quantity": 2,
+        "price": 70.99
+      },
+      {
+        "productId": "b2216058-8859-4c04-8c20-d09787a9bcf3",
+        "name": "Elden ring",
+        "quantity": 3,
+        "price": 70.99
+      }
+    ],
+    "totalPrice": 354.94999999999993,
+    "status": "pending",
+    "createdAt": "2025-11-12T22:47:31.449Z"
+  },
+  {
+    "id": "6e22edae-0230-4a9f-9b89-51be2fd116ab",
+    "userId": "user-uuid-001",
+    "products": [
+      {
+        "productId": "dde0a986-165c-4c48-b9ba-21d355ebec6c",
+        "name": "Sekiro",
+        "quantity": 3,
+        "price": 70.99
+      },
+      {
+        "productId": "b2216058-8859-4c04-8c20-d09787a9bcf3",
+        "name": "Elden ring",
+        "quantity": 4,
+        "price": 70.99
+      }
+    ],
+    "totalPrice": 496.92999999999995,
+    "status": "pending",
+    "createdAt": "2025-11-13T06:00:28.108Z"
+  },
+  {
+    "id": "636c497a-7969-4a09-8dfa-9ed9a5739b75",
+    "userId": "user-uuid-001",
+    "products": [
+      {
+        "productId": "dde0a986-165c-4c48-b9ba-21d355ebec6c",
+        "name": "Sekiro",
+        "quantity": 3,
+        "price": 70.99
+      },
+      {
+        "productId": "b2216058-8859-4c04-8c20-d09787a9bcf3",
+        "name": "Elden ring",
+        "quantity": 4,
+        "price": 70.99
+      }
+    ],
+    "totalPrice": 496.92999999999995,
+    "status": "pending",
+    "createdAt": "2025-11-13T06:23:43.828Z"
+  }
+]

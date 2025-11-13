@@ -1,0 +1,78 @@
+[
+  {
+    "id": "adbc548e-27f3-4c39-90c0-e3fd0d75022d",
+    "username": "JohnDoe",
+    "email": "john@example.com",
+    "password": "$2b$10$cqzaynFaOFf6K32SOzRmkO1XC5b/.NySoqO/jgc6AmFpwU7FjQ1Qa",
+    "role": "User",
+    "createdAt": "2025-11-12T14:06:21.086Z"
+  },
+  {
+    "id": "d53a07b7-cc7f-4b7d-9285-e4395f6c7995",
+    "username": "alice",
+    "email": "alice@example.com",
+    "password": "$2b$10$z0NKjywmlU7pCVMk9r0wdOJtomDS/xnE.wo9OZqjp4XIqmu2XrnK.",
+    "role": "User",
+    "createdAt": "2025-11-12T14:07:46.321Z"
+  },
+  {
+    "id": "admin-uuid",
+    "email": "admin@test.com",
+    "password": "hashed-password",
+    "role": "Admin"
+  },
+  {
+    "id": "admin-uuid-001",
+    "name": "Admin User",
+    "email": "admin@test.com",
+    "password": "$2b$10$cKmUta0Sc1Bpqw9.JACX4Ooa4HBnsPUd6jMgDB4Aa22tYv0HgSar6",
+    "role": "Admin"
+  },
+  {
+    "id": "user-uuid-001",
+    "name": "Normal User",
+    "email": "user@test.com",
+    "password": "$2b$10$CKclg5nDtrgfZiyPITNmIud3oQ14QfC3jsB82Yb2Tku2I7Bv.Lpq6",
+    "role": "User"
+  },
+  {
+    "id": "9010984d-27b9-4731-9fca-5fc05cc8d7f6",
+    "username": "Emre",
+    "email": "admin2@test.com",
+    "password": "$2b$10$DoNFB6IkXSLnMcbseXQWKOGa6MnFm15k2nwunmrnqvzP96h2VsX5m",
+    "role": "Admin",
+    "createdAt": "2025-11-12T17:02:07.201Z"
+  },
+  {
+    "id": "3c2cc17a-cf84-4f94-9f63-bda5fb984bb4",
+    "username": "Henos",
+    "email": "user2@test.com",
+    "password": "$2b$10$5xtrg.XULH4zXWKqEz36cOUJKDQjmz2vI.f/IBOD4XTZ182jRn2WW",
+    "role": "User",
+    "createdAt": "2025-11-12T20:56:17.474Z"
+  },
+  {
+    "id": "0ee1f31a-d7c9-47c7-9336-15fc102409a7",
+    "username": "Henaris",
+    "email": "user3@test.com",
+    "password": "$2b$10$nUil7YEExcrNIlCXo2v1s.S1HsMBrg75b4mm5ylH9CtfcEQi9g1WC",
+    "role": "User",
+    "createdAt": "2025-11-12T22:11:39.248Z"
+  },
+  {
+    "id": "bb17b081-d98b-4be4-8fb1-1dcc865598c0",
+    "username": "Nathan",
+    "email": "user4@test.com",
+    "password": "$2b$10$6Abtl0UkXxhtiisOhACLSeTkWRage6gCSzzS9KjTxP7VcVwIkIt1a",
+    "role": "User",
+    "createdAt": "2025-11-12T22:37:00.298Z"
+  },
+  {
+    "id": "088c5d07-2c1a-4d50-922c-f8573b946d41",
+    "username": "Henarison",
+    "email": "user5@test.com",
+    "password": "$2b$10$efvuJiESphP/9mnWlhk30ekoxOufZqUyANKm2igiANNwO.Y.fUZlK",
+    "role": "User",
+    "createdAt": "2025-11-12T23:27:09.834Z"
+  }
+]

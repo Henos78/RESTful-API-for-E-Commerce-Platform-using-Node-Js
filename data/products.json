@@ -1,0 +1,104 @@
+[
+  {
+    "id": "40f65619-31f4-407b-bf04-712097234a8e",
+    "name": "Wireless Mouse",
+    "description": "A smooth wireless mouse with long battery life.",
+    "price": 25.99,
+    "stock": 15,
+    "category": "Accessories",
+    "createdAt": "2025-11-11T21:46:24.515Z"
+  },
+  {
+    "id": "p1",
+    "name": "Test Product",
+    "description": "A sample product for testing orders.",
+    "price": 29.99,
+    "stock": 2,
+    "category": "Test",
+    "createdAt": "2025-11-12T10:00:00.000Z"
+  },
+  {
+    "id": "61efb4be-5d1d-4b67-ac5a-6caee51e2758",
+    "name": "Laptop Pro X",
+    "description": "High-end laptop for professionals",
+    "price": 1200.99,
+    "stock": 15,
+    "category": "Electronics",
+    "createdAt": "2025-11-12T17:34:11.867Z"
+  },
+  {
+    "id": "69ab41ae-d5ed-42e9-96a2-31069fd34937",
+    "name": "Laptop X",
+    "description": "High-end laptop for professionals",
+    "price": 1700.99,
+    "stock": 16,
+    "category": "Electronics",
+    "createdAt": "2025-11-12T17:37:26.790Z"
+  },
+  {
+    "id": "dde0a986-165c-4c48-b9ba-21d355ebec6c",
+    "name": "Sekiro",
+    "description": "Game of the Year 2019",
+    "price": 70.99,
+    "stock": 86,
+    "category": "Games",
+    "createdAt": "2025-11-12T19:17:18.716Z",
+    "updatedAt": "2025-11-12T19:24:07.859Z"
+  },
+  {
+    "id": "b2216058-8859-4c04-8c20-d09787a9bcf3",
+    "name": "Elden ring",
+    "description": "Game of the Year 2022",
+    "price": 70.99,
+    "stock": 69,
+    "category": "Games",
+    "createdAt": "2025-11-12T19:24:50.941Z",
+    "updatedAt": "2025-11-12T22:47:31.384Z"
+  },
+  {
+    "id": "a7395a94-4367-423a-9162-0000d7ff0463",
+    "name": "God of War 2: Ragnarok",
+    "description": "A story about a father and son on a journey to find their place as Gods in the Norse Mythology realm.",
+    "price": 80.99,
+    "stock": 95,
+    "category": "Games",
+    "createdAt": "2025-11-12T21:25:01.105Z"
+  },
+  {
+    "id": "7a62b3fb-edef-49d0-af98-46af3a513ea4",
+    "name": "God of War 2: Ragnarok",
+    "description": "A story about a father and son on a journey to find their place as Gods in the Norse Mythology realm.",
+    "price": 80.99,
+    "stock": 95,
+    "category": "Games",
+    "createdAt": "2025-11-12T22:47:31.359Z"
+  },
+  {
+    "id": "a5cdc0eb-65d2-44a2-8bc6-8931e5af3552",
+    "name": "Assassin Creed: Shadows",
+    "description": "an action-adventure game set in 16th-century feudal Japan during the Sengoku period, where players follow the separate but intertwined stories of two protagonists: the samurai Yasuke and the shinobi Naoe.",
+    "price": 80.99,
+    "stock": 105,
+    "category": "Games",
+    "createdAt": "2025-11-13T05:31:30.688Z"
+  },
+  {
+    "id": "686dbffb-8a86-4a90-85d2-8ef456031673",
+    "name": "Assassin Creed: Shadows",
+    "description": "an action-adventure game set in 16th-century feudal Japan during the Sengoku period, where players follow the separate but intertwined stories of two protagonists: the samurai Yasuke and the shinobi Naoe.",
+    "price": 70.99,
+    "stock": 80,
+    "category": "Games",
+    "createdAt": "2025-11-13T05:32:16.634Z",
+    "updatedAt": "2025-11-13T06:23:43.781Z"
+  },
+  {
+    "id": "ca927743-092e-4fc7-adda-b7ed28b1e2f2",
+    "name": "Assassin Creed: Shadows",
+    "description": "an action-adventure game set in 16th-century feudal Japan during the Sengoku period, where players follow the separate but intertwined stories of two protagonists: the samurai Yasuke and the shinobi Naoe.",
+    "price": 80.99,
+    "stock": 111,
+    "category": "Games",
+    "createdAt": "2025-11-13T06:23:43.761Z"
+  }
+]
