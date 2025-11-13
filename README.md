@@ -80,8 +80,7 @@ npm run dev
 API Base URL: \`http://localhost:4000\`
 
 ## Environment variables
-- \`PORT\` — server port (default 4000)
-- \`JWT_SECRET\` — add your own secert for sigining JWTs
+
 | Variable     | Description                   | Example       |
 | ------------ | ----------------------------- | ------------- |
 | `PORT`       | Server port                   | `4000`        |
