@@ -50,6 +50,8 @@ The API supports **JWT authentication**, **role-based access control**, **produc
 
 ---
 
+## API Documentation
+Here is a link to an API Documentation on Postman [API Documenation](https://documenter.getpostman.com/view/49957615/2sB3WvLcwg)
 
 ## Setup (Local)
 1. Clone:
